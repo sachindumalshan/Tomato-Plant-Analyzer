@@ -1,0 +1,11 @@
+numpy
+opencv-python
+Pillow
+pyserial
+requests
+pymongo
+python-dotenv
+# Install these directly on the Raspberry Pi:
+# RPi.GPIO
+# Adafruit_DHT
+# adafruit-circuitpython-vl53l1x

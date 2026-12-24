@@ -1,9 +1,1 @@
-P1|Status:Early Blight|100.00%
-P2|Status:Early Blight|100.00%
-P3|Status:Healthy|99.99%
-P4|Status:Yellow leaf curl virus|99.99%
-P5|Status:Healthy|99.94%
-P6|Status:Healthy|80.93%
-P7|Status:Powder Mildew|100.00%
-P8|Status:Powder Mildew|100.00%
-P9|Status:Yellow leaf curl virus|100.00%
+Live|Status:Early Blight|53.94%
