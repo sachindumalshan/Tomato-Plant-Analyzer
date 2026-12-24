@@ -1,0 +1,6 @@
+numpy>=1.26
+tensorflow>=2.16
+pymongo>=4.8
+python-dotenv>=1.0
+opencv-python>=4.10
+pillow>=10.0
